@@ -17,7 +17,7 @@ with st.container():
         st.markdown("### 직업 / 역할")
         st.write("인천대 수학교육과 3학년 학생")  # 여기에 직업 변경
         st.markdown("### 연령")
-        st.write("2000년생 할저씨")
+        st.write("2000년생")
         st.markdown("### 위치")
         st.write("경기 이천, 대한민국")  # 여기에 위치 변경
 
